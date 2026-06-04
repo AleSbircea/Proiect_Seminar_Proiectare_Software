@@ -1,0 +1,1 @@
+rootProject.name = "Proiect_Seminar_Proiectare_Software"
